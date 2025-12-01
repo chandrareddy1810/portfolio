@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Name — UI/UX Designer</title>
+  <meta name="description" content="Portfolio of Your Name — UI/UX Designer. Product design, UX research, prototyping, and visual design." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0f1724;--card:#0b1320;--muted:#9aa4b2;--accent:#7c5cff;--glass: rgba(255,255,255,0.04);}
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,Arial; background:linear-gradient(180deg,#071027 0%, #07182a 60%); color:#e6eef8}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1100px;margin:0 auto;padding:48px 20px}
+    header{display:flex;align-items:center;justify-content:space-between;margin-bottom:34px}
+    .logo{display:flex;gap:12px;align-items:center}
+    .logo .mark{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#4fb6ff);display:flex;align-items:center;justify-content:center;font-weight:700;color:#051025}
+    nav{display:flex;gap:18px;align-items:center}
+    nav a{color:var(--muted);font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr 380px;gap:36px;align-items:center;margin-bottom:48px}
+    .hero h1{font-size:38px;margin:0 0 12px;line-height:1.02}
+    .hero p{color:var(--muted);margin:0 0 20px}
+    .cta{display:flex;gap:12px}
+    .btn{padding:12px 18px;border-radius:10px;font-weight:700;cursor:pointer;border:0}
+    .btn-primary{background:linear-gradient(90deg,var(--accent),#4fb6ff);color:#041025}
+    .btn-ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+    .profile-card{background:var(--card);padding:18px;border-radius:14px;backdrop-filter: blur(6px)}
+    .profile-card img{width:100%;border-radius:10px;display:block;margin-bottom:12px}
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .chip{background:var(--glass);padding:8px 10px;border-radius:999px;color:var(--muted);font-weight:600;font-size:13px}
+    section{margin-bottom:44px}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .project{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+    .project h3{margin:0 0 8px}
+    .meta{color:var(--muted);font-size:13px;margin-bottom:12px}
+    .process{display:flex;gap:12px;flex-wrap:wrap}
+    .step{background:var(--card);padding:16px;border-radius:10px;min-width:180px}
+    footer{color:var(--muted);font-size:14px;padding:24px 0;border-top:1px solid rgba(255,255,255,0.02)}
+    @media (max-width:880px){.hero{grid-template-columns:1fr;}.grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <div class="mark">YR</div>
+        <div>
+          <div style="font-weight:800">Your Name</div>
+          <div style="font-size:13px;color:var(--muted);margin-top:2px">UI / UX Designer — Product & Interaction</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <h1>Designing clear products & delightful interactions</h1>
+          <p>I’m a product designer who blends user research, UX strategy, and polished visual design to build intuitive digital experiences — from early concepts to high‑fidelity prototypes.</p>
+          <div class="cta">
+            <button class="btn btn-primary">View case studies</button>
+            <a href="#contact"><button class="btn btn-ghost">Hire me</button></a>
+          </div>
+
+          <div style="margin-top:22px">
+            <div style="font-weight:700;margin-bottom:8px">Selected tools</div>
+            <div class="skills">
+              <div class="chip">Figma</div>
+              <div class="chip">Sketch</div>
+              <div class="chip">Miro</div>
+              <div class="chip">Principle</div>
+              <div class="chip">HTML & CSS</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="profile-card">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="profile">
+          <div style="font-weight:700">Your Name</div>
+          <div style="font-size:13px;color:var(--muted);margin-bottom:12px">Senior UI/UX Designer — Product-led teams</div>
+          <div style="display:flex;gap:10px;margin-bottom:10px">
+            <div style="font-size:13px;color:var(--muted)"><strong>Location</strong><div>India</div></div>
+            <div style="font-size:13px;color:var(--muted)"><strong>Email</strong><div>you@domain.com</div></div>
+          </div>
+          <div style="font-size:13px;color:var(--muted)">Quick bio — 6+ years designing web and mobile products with a focus on fintech, SaaS, and enterprise workflows.</div>
+        </aside>
+      </section>
+
+      <section id="projects">
+        <h2 style="margin-top:0">Selected projects</h2>
+        <div class="grid">
+          <article class="project">
+            <div class="meta">Fintech • Mobile app • 2025</div>
+            <h3>LoanFlow — Simplified loan application</h3>
+            <p class="meta">Role: Lead product designer — Responsibilities: research, IA, prototyping, design system</p>
+            <p style="color:var(--muted);font-size:14px">Short summary: Redesigned the loan onboarding flow, reducing time-to-complete by 28% and improving NPS for application experience.</p>
+          </article>
+
+          <article class="project">
+            <div class="meta">SaaS • Web dashboard • 2024</div>
+            <h3>InsightBoard — Analytics dashboard</h3>
+            <p class="meta">Role: Product designer — Responsibilities: dashboards, interactions, visual components</p>
+            <p style="color:var(--muted);font-size:14px">Summary: Built a modular dashboard system for multi-tenant customers with customizable widgets and accessible charts.</p>
+          </article>
+
+          <article class="project">
+            <div class="meta">Enterprise • Workflow • 2023</div>
+            <h3>ClaimsPro — Case management</h3>
+            <p class="meta">Role: UX lead — Responsibilities: research, service design, prototyping</p>
+            <p style="color:var(--muted);font-size:14px">Summary: Redesigned the case triage flow — decreased average handle time and improved visibility across teams.</p>
+          </article>
+
+          <article class="project">
+            <div class="meta">Personal • Experiment • 2025</div>
+            <h3>Design System Kit</h3>
+            <p class="meta">Role: Creator — Responsibilities: tokens, components, documentation</p>
+            <p style="color:var(--muted);font-size:14px">Summary: A reusable UI kit focusing on accessible components and token-driven theming.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="about">
+        <h2>About me</h2>
+        <p style="color:var(--muted)">I combine quantitative research with user interviews and product strategy to make design decisions that move metrics and delight users. I enjoy simplifying complex flows and building design systems that scale.</p>
+        <div style="margin-top:14px;display:flex;gap:18px;flex-wrap:wrap">
+          <div style="min-width:220px">
+            <strong>Expertise</strong>
+            <ul style="color:var(--muted)">
+              <li>UX research & usability testing</li>
+              <li>Interaction & visual design</li>
+              <li>Design systems & component libraries</li>
+              <li>Prototyping & handoff</li>
+            </ul>
+          </div>
+
+          <div style="min-width:220px">
+            <strong>Impact highlights</strong>
+            <ul style="color:var(--muted)">
+              <li>Improved onboarding completion by 28%</li>
+              <li>Reduced support tickets by 18% after redesigns</li>
+              <li>Built a design system used across 3 products</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="process">
+        <h2>Design process</h2>
+        <div class="process">
+          <div class="step"><strong>Discover</strong><div style="color:var(--muted);font-size:13px;margin-top:6px">Research, interviews, analytics</div></div>
+          <div class="step"><strong>Define</strong><div style="color:var(--muted);font-size:13px;margin-top:6px">Personas, IA, journey maps</div></div>
+          <div class="step"><strong>Design</strong><div style="color:var(--muted);font-size:13px;margin-top:6px">Wireframes, UI, prototypes</div></div>
+          <div class="step"><strong>Deliver</strong><div style="color:var(--muted);font-size:13px;margin-top:6px">Handoff, QA, iterations</div></div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <p style="color:var(--muted)">Interested in working together? Drop a note — I typically respond within 24–48 hours.</p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:10px">
+          <a href="mailto:you@domain.com" class="btn btn-primary">Email me</a>
+          <a href="/Your-Resume.pdf" class="btn btn-ghost">Download resume</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px">
+        <div>© Your Name — UI/UX Designer</div>
+        <div style="color:var(--muted)">Built with ❤️ — Figma • Prototypes • Frontend</div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
